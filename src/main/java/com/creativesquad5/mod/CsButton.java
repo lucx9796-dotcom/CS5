@@ -16,9 +16,10 @@ public class CsButton extends Button.Plain {
             .append(Component.literal("CS").withStyle(Style.EMPTY.withBold(true).withColor(0xEDAD36)))
             .append(Component.literal(" - Entrar na Creative Squad 5").withStyle(ChatFormatting.YELLOW));
 
-    // fonte da mesa de encantamento (alfabeto galactico), vermelho escuro
+    // fonte da mesa de encantamento (alfabeto galactico), vermelho escuro, embaralhando (bug)
     private static final Style GALACTIC = Style.EMPTY
             .withColor(ChatFormatting.DARK_RED)
+            .withObfuscated(true) // animacao de bug: os glifos trocam sozinhos
             .withFont(new FontDescription.Resource(Identifier.withDefaultNamespace("alt")));
 
     // 2 glifos "bugados" de cada lado, e PROTEJA SEU BIOMA normal no meio (vermelho escuro)
