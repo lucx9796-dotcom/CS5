@@ -18,6 +18,7 @@ public abstract class ConnectScreenMixin extends Screen {
         super(title);
     }
 
+    // ImageWidget desenha a textura sem escalar (1:1); passar iw/ih como tamanho da textura estica a imagem inteira.
     // HEAD: a imagem e adicionada ANTES do botao "Cancelar", entao fica atras dele
     @Inject(method = "init", at = @At("HEAD"))
     private void cs5$background(CallbackInfo ci) {
@@ -25,7 +26,7 @@ public abstract class ConnectScreenMixin extends Screen {
         int w = this.width, h = this.height;
         int iw = w, ih = Math.round(w / aspect);
         if (ih < h) { ih = h; iw = Math.round(h * aspect); } // "cover"
-        ImageWidget bg = ImageWidget.texture(iw, ih, CS5.LOADING_BG, CS5.BG_W, CS5.BG_H);
+        ImageWidget bg = ImageWidget.texture(iw, ih, CS5.LOADING_BG, iw, ih);
         bg.setPosition((w - iw) / 2, (h - ih) / 2);
         this.addRenderableWidget(bg);
     }

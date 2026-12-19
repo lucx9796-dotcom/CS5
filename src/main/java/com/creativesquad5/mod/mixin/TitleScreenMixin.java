@@ -56,11 +56,11 @@ public abstract class TitleScreenMixin extends Screen {
         }));
 
         // 3) logo nova (a original do jogo fica transparente via resource override)
-        int logoW = 210;
+        int logoW = 256; // tamanho real da imagem (1:1, igual ao logo do jogo)
         int logoH = Math.round(logoW * (float) CS5.LOGO_H / CS5.LOGO_W);
         int bottom = (single != null ? single.getY() : rowY - 24) - 8;
         int top = Math.max(6, bottom - logoH);
-        ImageWidget logo = ImageWidget.texture(logoW, logoH, CS5.LOGO, CS5.LOGO_W, CS5.LOGO_H);
+        ImageWidget logo = ImageWidget.texture(logoW, logoH, CS5.LOGO, logoW, logoH);
         logo.setPosition(this.width / 2 - logoW / 2, top);
         this.addRenderableWidget(logo);
     }
