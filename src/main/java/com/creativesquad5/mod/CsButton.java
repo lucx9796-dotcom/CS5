@@ -6,7 +6,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 
 /** Botao que troca o texto quando o mouse esta em cima (ou foco por teclado). */
-public class CsButton extends Button {
+public class CsButton extends Button.Plain {
 
     // CS (negrito, #edad36) + " - Entrar na Creative Squad 5" (amarelo)
     private static final Component NORMAL = Component.literal("CS")
