@@ -10,7 +10,7 @@ public final class CS5 {
     public static final String SERVER_NAME = "Creative Squad 5";
 
     public static final Identifier LOGO = Identifier.fromNamespaceAndPath(MOD_ID, "textures/gui/logo.png");
-    public static final int LOGO_W = 1024, LOGO_H = 351;
+    public static final int LOGO_W = 256, LOGO_H = 64;
 
     public static final Identifier LOADING_BG = Identifier.fromNamespaceAndPath(MOD_ID, "textures/gui/loading_bg.png");
     public static final int BG_W = 1684, BG_H = 934;
